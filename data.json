@@ -1,44 +1,31 @@
 {
-  "updated_at": "2026-12-14T09:28:53.076Z",
+  "updated_at": "2026-12-15T09:58:54.365Z",
   "me": {
     "handle": "ariel_betta45",
     "label": "Ariel Betta (vos)",
     "followers": 1080,
-    "hearts": 86734,
-    "top_video_views": 54648,
+    "hearts": 87027,
+    "top_video_views": 54883,
     "top_video_label": "Flamenco campeón con su propio trofeo #CapCut #brasil #futbol#campeon #brasileirao ",
     "ok": true,
     "videos": [
       {
         "id": "7711463739341442311",
         "title": "Flamenco campeón con su propio trofeo #CapCut #brasil #futbol#campeon #brasileirao ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooif3mG1gAvoAvNDiw5kIInAqrEPIXK9C0YwIB~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/okx4n1AAvABVAgBcC3wEf9IwpiIJkgGA2KiEAL.webp?dr=1368&refresh_token=v3_e9213536&x-expires=1797325200&x-signature=LkpGwgz%2BQFw6mcmpeGB0pPTYShY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooif3mG1gAvoAvNDiw5kIInAqrEPIXK9C0YwIB~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/okx4n1AAvABVAgBcC3wEf9IwpiIJkgGA2KiEAL.webp?dr=1368&refresh_token=v3_8004c01e&x-expires=1797411600&x-signature=GuhSSWM2GF05LvQ7046rdY9Sm8s%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7711463739341442311?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 54648,
-        "likes": 8912,
+        "views": 54883,
+        "likes": 8947,
         "comments": 78,
-        "shares": 269,
+        "shares": 270,
         "created": "2026-11-23",
         "trending": false,
         "percentile": 100
       },
       {
-        "id": "7704838349390957832",
-        "title": "Martínez cuarta la liga de todos lados  #river #martinezcuarta #futbol #calificaciones #fy ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8Y1dCBpIAAiVT1GfCAwIadiVot7xT3qbpsIqF~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_91166e6a&x-expires=1797325200&x-signature=OXNvUAEjD2ZlAt5fziI4UXozDRM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-        "url": "https://www.tiktok.com/@ariel_betta45/video/7704838349390957832?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 28005,
-        "likes": 2553,
-        "comments": 10,
-        "shares": 141,
-        "created": "2026-11-05",
-        "trending": false,
-        "percentile": 97
-      },
-      {
         "id": "7708496599529327890",
         "title": "El papelon de 412 vs Luzu #luzu #412 #davooxeneize #lacobra #futbol ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4IRg4SeCdwgxfIjpK9VrJLkcJKGnfADAydN0C~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/osEA6VCIlEhAaAjkeYIADFEDTFDgFeA2LfVdN4.webp?dr=1368&refresh_token=v3_c1b42b32&x-expires=1797325200&x-signature=SAebhTHcmztefd2%2FXbbLwuIuqKs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4IRg4SeCdwgxfIjpK9VrJLkcJKGnfADAydN0C~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/osEA6VCIlEhAaAjkeYIADFEDTFDgFeA2LfVdN4.webp?dr=1368&refresh_token=v3_06219845&x-expires=1797411600&x-signature=qgXEORJ%2F%2BTXpOWmKE2lNR9ab72E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7708496599529327890?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
         "views": 12249,
         "likes": 989,
@@ -46,14 +33,27 @@
         "shares": 73,
         "created": "2026-11-15",
         "trending": false,
+        "percentile": 97
+      },
+      {
+        "id": "7718970262544305415",
+        "title": "Neymar y el cumple de su hermana  #futbol #curiosidades #neymar #carnaval #CapCut ",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocpEBHUcyQA0rij4yDSqffI7MgE8DBDwrQkRlF~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/owAYSpneGQApufkUA2LA4hjzSEezWADIIqAcIP.webp?dr=1368&refresh_token=v3_a9658915&x-expires=1797411600&x-signature=ZXVyan3O1agJUTKqBZv%2BBc2U4FA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+        "url": "https://www.tiktok.com/@ariel_betta45/video/7718970262544305415?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
+        "views": 5684,
+        "likes": 241,
+        "comments": 0,
+        "shares": 2,
+        "created": "2026-12-14",
+        "trending": true,
         "percentile": 95
       },
       {
         "id": "7706204652676599047",
         "title": "Lo rajaron a Courtois #belgica🇧🇪 #whatsapp #futbol #seleccion #fyp ",
-        "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8DEi8lGIEoIog4CexDDfDjjfMAFEd9A9OMVIo~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/oMPCAWsfDxXqiBAzEgFPR8wBgihEUlA2TjekIA.webp?dr=1368&refresh_token=v3_c87507c8&x-expires=1797325200&x-signature=zaRmm5WWxTd2VziWgTRLZ7Qa%2FMA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8DEi8lGIEoIog4CexDDfDjjfMAFEd9A9OMVIo~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/oMPCAWsfDxXqiBAzEgFPR8wBgihEUlA2TjekIA.webp?dr=1368&refresh_token=v3_d9f983cd&x-expires=1797411600&x-signature=C7DNXxYR9JhKo%2BfS26BQqWvwgdI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7706204652676599047?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 4890,
+        "views": 4892,
         "likes": 202,
         "comments": 4,
         "shares": 1,
@@ -62,24 +62,24 @@
         "percentile": 92
       },
       {
-        "id": "7718970262544305415",
-        "title": "Neymar y el cumple de su hermana  #futbol #curiosidades #neymar #carnaval #CapCut ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocpEBHUcyQA0rij4yDSqffI7MgE8DBDwrQkRlF~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/owAYSpneGQApufkUA2LA4hjzSEezWADIIqAcIP.webp?dr=1368&refresh_token=v3_cafe1671&x-expires=1797325200&x-signature=%2BLcvOzduT5Lb31FmjDBGfnGgPC0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-        "url": "https://www.tiktok.com/@ariel_betta45/video/7718970262544305415?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 4211,
-        "likes": 210,
-        "comments": 0,
-        "shares": 2,
-        "created": "2026-12-14",
+        "id": "7719314756057697544",
+        "title": "Mi primer penal en el Maracaná no fue como me lo esperaba 🫠 #penal #futbol #brasil #maracana #argentina ",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o45I3BieQMBIoGQCeB0GeDIjLvALP5QAUSJWQ9~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_7e699291&x-expires=1797411600&x-signature=lJfgM5btmfpueTRsK1zuKevSND8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+        "url": "https://www.tiktok.com/@ariel_betta45/video/7719314756057697544?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
+        "views": 3675,
+        "likes": 161,
+        "comments": 7,
+        "shares": 5,
+        "created": "2026-12-15",
         "trending": false,
         "percentile": 90
       },
       {
         "id": "7717314975538089234",
         "title": "El presente de Botafogo #brasil #futbol #botafogo #juguetes #argentina ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYmWtDGGQAc876CExBZEpEXfSI0RglFPrZB2uf~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/o0ADIjGGLA2xM0ymAjfeAE0IgyaIQ4AeAWtxNI.webp?dr=1368&refresh_token=v3_dc047c37&x-expires=1797325200&x-signature=neaSjpFsPlsQqQo9sD8cT8Sfjio%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYmWtDGGQAc876CExBZEpEXfSI0RglFPrZB2uf~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/o0ADIjGGLA2xM0ymAjfeAE0IgyaIQ4AeAWtxNI.webp?dr=1368&refresh_token=v3_3d5a916e&x-expires=1797411600&x-signature=byZwyp1gKDjFPorsj%2Bcgm97zZ5Y%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7717314975538089234?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 2868,
+        "views": 2873,
         "likes": 169,
         "comments": 2,
         "shares": 5,
@@ -90,22 +90,22 @@
       {
         "id": "7718577016332750087",
         "title": "Las malas desiciones de Neymar #CapCut #neymar #brasil #futbol #barcelona ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYqbAQvBKE83In1Cj58YAjavdBPAYiJAiAAeIw~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/owiJPAg1jAt9AK8Ai66vAI5BKndfIPdACSwwEB.webp?dr=1368&refresh_token=v3_36f1a9ed&x-expires=1797325200&x-signature=6s85a1kdGb58xpMTAS7R5WqiwC8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYqbAQvBKE83In1Cj58YAjavdBPAYiJAiAAeIw~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/owiJPAg1jAt9AK8Ai66vAI5BKndfIPdACSwwEB.webp?dr=1368&refresh_token=v3_1835e59e&x-expires=1797411600&x-signature=ThvYhNT4UxWgMJ2uE5i%2Ba6L2Nls%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7718577016332750087?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 2821,
+        "views": 2836,
         "likes": 89,
         "comments": 2,
         "shares": 1,
         "created": "2026-12-13",
-        "trending": true,
+        "trending": false,
         "percentile": 85
       },
       {
         "id": "7712596162196360466",
         "title": "Los laterales derechos de Boca #CapCut #boca #laterales #futbol #argentina ",
-        "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oESKrBQgUFDsgJAdQwAEBNLRWUFuRCBELsfvfu~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/oIPK6AKB1Bpwka0iiAAF0AE3CAhIfh8wRIIVAv.webp?dr=1368&refresh_token=v3_1fba134c&x-expires=1797325200&x-signature=n3KI6JfUUP7jF7nzNorBYOAtX6w%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oESKrBQgUFDsgJAdQwAEBNLRWUFuRCBELsfvfu~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/oIPK6AKB1Bpwka0iiAAF0AE3CAhIfh8wRIIVAv.webp?dr=1368&refresh_token=v3_8e80a43b&x-expires=1797411600&x-signature=Ql79NIF97%2F4YoonvH7Dp%2BxDkaq0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7712596162196360466?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 2730,
+        "views": 2731,
         "likes": 199,
         "comments": 13,
         "shares": 3,
@@ -116,7 +116,7 @@
       {
         "id": "7705587149298601223",
         "title": "Es un chiste lo de Rosario Central JAJAJAJA #futbol #boca #Rosario #argentina #festejo ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okBUvtf8D9a91isCIT0AA3qdidIAvIJwIuLKHD~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/o4EAIo0f3rGEahIjev3VYAF16AzDeDADA1i5vE.webp?dr=1368&refresh_token=v3_93ed3bad&x-expires=1797325200&x-signature=SisSv6Zb5g88VOrz9XQe8iTxjZ0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okBUvtf8D9a91isCIT0AA3qdidIAvIJwIuLKHD~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/o4EAIo0f3rGEahIjev3VYAF16AzDeDADA1i5vE.webp?dr=1368&refresh_token=v3_3f2fde79&x-expires=1797411600&x-signature=M0BXfdBdsvjTpL3XyJrTDJdOniY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7705587149298601223?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
         "views": 2728,
         "likes": 204,
@@ -129,9 +129,9 @@
       {
         "id": "7716241329763781906",
         "title": "Las subtramas Del City Rojo  #manchesterunited #futbol #inglaterra #premierleague #capcut ",
-        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o44DBVGgLAf5KMrbAjecAC2I1wRQQoFeAWzbtI~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/ocMzWDQwFAGlArAPIfAIEocreoLUjKYIJAHjeA.webp?dr=1368&refresh_token=v3_ef06fafe&x-expires=1797325200&x-signature=wYdFFbycnLoRTEGi%2F1T4oAMdtmI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+        "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o44DBVGgLAf5KMrbAjecAC2I1wRQQoFeAWzbtI~tplv-tiktokx-dmt-logoccm:300:400:tos-alisg-i-0068/ocMzWDQwFAGlArAPIfAIEocreoLUjKYIJAHjeA.webp?dr=1368&refresh_token=v3_a16809bd&x-expires=1797411600&x-signature=rTynOgWkjalZQSzwUu0a0fwhpBk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
         "url": "https://www.tiktok.com/@ariel_betta45/video/7716241329763781906?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb",
-        "views": 2596,
+        "views": 2597,
         "likes": 260,
         "comments": 2,
         "shares": 0,
@@ -142,128 +142,6 @@
     ],
     "top_video_auto": true,
     "video_history": {
-      "7696266270097919239": [
-        {
-          "date": "2026-10-22",
-          "views": 4700
-        },
-        {
-          "date": "2026-10-23",
-          "views": 4705
-        },
-        {
-          "date": "2026-10-24",
-          "views": 4709
-        },
-        {
-          "date": "2026-10-25",
-          "views": 4712
-        },
-        {
-          "date": "2026-10-26",
-          "views": 4715
-        },
-        {
-          "date": "2026-10-27",
-          "views": 4716
-        },
-        {
-          "date": "2026-10-28",
-          "views": 4716
-        },
-        {
-          "date": "2026-10-29",
-          "views": 4717
-        },
-        {
-          "date": "2026-10-30",
-          "views": 4723
-        },
-        {
-          "date": "2026-10-31",
-          "views": 4727
-        },
-        {
-          "date": "2026-11-01",
-          "views": 4733
-        },
-        {
-          "date": "2026-11-02",
-          "views": 4736
-        },
-        {
-          "date": "2026-11-03",
-          "views": 4736
-        },
-        {
-          "date": "2026-11-04",
-          "views": 4738
-        },
-        {
-          "date": "2026-11-05",
-          "views": 4738
-        },
-        {
-          "date": "2026-11-06",
-          "views": 4738
-        },
-        {
-          "date": "2026-11-07",
-          "views": 4740
-        },
-        {
-          "date": "2026-11-08",
-          "views": 4740
-        },
-        {
-          "date": "2026-11-09",
-          "views": 4743
-        },
-        {
-          "date": "2026-11-10",
-          "views": 4744
-        },
-        {
-          "date": "2026-11-11",
-          "views": 4744
-        },
-        {
-          "date": "2026-11-12",
-          "views": 4744
-        },
-        {
-          "date": "2026-11-13",
-          "views": 4744
-        },
-        {
-          "date": "2026-11-14",
-          "views": 4744
-        },
-        {
-          "date": "2026-11-15",
-          "views": 4745
-        },
-        {
-          "date": "2026-11-16",
-          "views": 4748
-        },
-        {
-          "date": "2026-11-17",
-          "views": 4749
-        },
-        {
-          "date": "2026-11-18",
-          "views": 4749
-        },
-        {
-          "date": "2026-11-19",
-          "views": 4749
-        },
-        {
-          "date": "2026-11-20",
-          "views": 4749
-        }
-      ],
       "7696643307463544082": [
         {
           "date": "2026-10-24",
@@ -3194,10 +3072,6 @@
       ],
       "7705174123319676168": [
         {
-          "date": "2026-11-15",
-          "views": 699
-        },
-        {
           "date": "2026-11-16",
           "views": 703
         },
@@ -3312,13 +3186,13 @@
         {
           "date": "2026-12-14",
           "views": 716
+        },
+        {
+          "date": "2026-12-15",
+          "views": 716
         }
       ],
       "7705463490353335560": [
-        {
-          "date": "2026-11-15",
-          "views": 607
-        },
         {
           "date": "2026-11-16",
           "views": 610
@@ -3434,13 +3308,13 @@
         {
           "date": "2026-12-14",
           "views": 622
+        },
+        {
+          "date": "2026-12-15",
+          "views": 622
         }
       ],
       "7705587149298601223": [
-        {
-          "date": "2026-11-15",
-          "views": 2715
-        },
         {
           "date": "2026-11-16",
           "views": 2716
@@ -3556,13 +3430,13 @@
         {
           "date": "2026-12-14",
           "views": 2728
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2728
         }
       ],
       "7705775028360482049": [
-        {
-          "date": "2026-11-15",
-          "views": 1547
-        },
         {
           "date": "2026-11-16",
           "views": 1549
@@ -3678,13 +3552,13 @@
         {
           "date": "2026-12-14",
           "views": 1572
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1572
         }
       ],
       "7706204652676599047": [
-        {
-          "date": "2026-11-15",
-          "views": 4834
-        },
         {
           "date": "2026-11-16",
           "views": 4852
@@ -3800,13 +3674,13 @@
         {
           "date": "2026-12-14",
           "views": 4890
+        },
+        {
+          "date": "2026-12-15",
+          "views": 4892
         }
       ],
       "7706580397794135314": [
-        {
-          "date": "2026-11-15",
-          "views": 650
-        },
         {
           "date": "2026-11-16",
           "views": 656
@@ -3922,13 +3796,13 @@
         {
           "date": "2026-12-14",
           "views": 667
+        },
+        {
+          "date": "2026-12-15",
+          "views": 667
         }
       ],
       "7707079542220901640": [
-        {
-          "date": "2026-11-15",
-          "views": 622
-        },
         {
           "date": "2026-11-16",
           "views": 625
@@ -4044,13 +3918,13 @@
         {
           "date": "2026-12-14",
           "views": 637
+        },
+        {
+          "date": "2026-12-15",
+          "views": 637
         }
       ],
       "7707439760184298770": [
-        {
-          "date": "2026-11-15",
-          "views": 795
-        },
         {
           "date": "2026-11-16",
           "views": 803
@@ -4166,13 +4040,13 @@
         {
           "date": "2026-12-14",
           "views": 823
+        },
+        {
+          "date": "2026-12-15",
+          "views": 823
         }
       ],
       "7707794769816128776": [
-        {
-          "date": "2026-11-15",
-          "views": 2100
-        },
         {
           "date": "2026-11-16",
           "views": 2111
@@ -4288,13 +4162,13 @@
         {
           "date": "2026-12-14",
           "views": 2127
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2127
         }
       ],
       "7708033711576534280": [
-        {
-          "date": "2026-11-15",
-          "views": 588
-        },
         {
           "date": "2026-11-16",
           "views": 606
@@ -4409,6 +4283,10 @@
         },
         {
           "date": "2026-12-14",
+          "views": 676
+        },
+        {
+          "date": "2026-12-15",
           "views": 676
         }
       ],
@@ -4528,6 +4406,10 @@
         {
           "date": "2026-12-14",
           "views": 12249
+        },
+        {
+          "date": "2026-12-15",
+          "views": 12249
         }
       ],
       "7708919132099513608": [
@@ -4642,6 +4524,10 @@
         {
           "date": "2026-12-14",
           "views": 608
+        },
+        {
+          "date": "2026-12-15",
+          "views": 608
         }
       ],
       "7709257516034624786": [
@@ -4752,6 +4638,10 @@
         {
           "date": "2026-12-14",
           "views": 604
+        },
+        {
+          "date": "2026-12-15",
+          "views": 604
         }
       ],
       "7709652861789064455": [
@@ -4858,6 +4748,10 @@
         {
           "date": "2026-12-14",
           "views": 580
+        },
+        {
+          "date": "2026-12-15",
+          "views": 580
         }
       ],
       "7710040488815971592": [
@@ -4960,6 +4854,10 @@
         {
           "date": "2026-12-14",
           "views": 565
+        },
+        {
+          "date": "2026-12-15",
+          "views": 565
         }
       ],
       "7710374625112280327": [
@@ -5058,6 +4956,10 @@
         {
           "date": "2026-12-14",
           "views": 613
+        },
+        {
+          "date": "2026-12-15",
+          "views": 613
         }
       ],
       "7710803489269779730": [
@@ -5151,6 +5053,10 @@
         },
         {
           "date": "2026-12-14",
+          "views": 528
+        },
+        {
+          "date": "2026-12-15",
           "views": 528
         }
       ],
@@ -5246,6 +5152,10 @@
         {
           "date": "2026-12-14",
           "views": 495
+        },
+        {
+          "date": "2026-12-15",
+          "views": 495
         }
       ],
       "7711463739341442311": [
@@ -5336,6 +5246,10 @@
         {
           "date": "2026-12-14",
           "views": 54648
+        },
+        {
+          "date": "2026-12-15",
+          "views": 54883
         }
       ],
       "7711888108970626322": [
@@ -5418,6 +5332,10 @@
         {
           "date": "2026-12-14",
           "views": 617
+        },
+        {
+          "date": "2026-12-15",
+          "views": 617
         }
       ],
       "7712290106924748039": [
@@ -5496,6 +5414,10 @@
         {
           "date": "2026-12-14",
           "views": 1289
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1289
         }
       ],
       "7712596162196360466": [
@@ -5570,6 +5492,10 @@
         {
           "date": "2026-12-14",
           "views": 2730
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2731
         }
       ],
       "7712970389248347410": [
@@ -5640,6 +5566,10 @@
         {
           "date": "2026-12-14",
           "views": 2001
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2001
         }
       ],
       "7713365815101345032": [
@@ -5706,6 +5636,10 @@
         {
           "date": "2026-12-14",
           "views": 442
+        },
+        {
+          "date": "2026-12-15",
+          "views": 443
         }
       ],
       "7713785148277378322": [
@@ -5768,6 +5702,10 @@
         {
           "date": "2026-12-14",
           "views": 957
+        },
+        {
+          "date": "2026-12-15",
+          "views": 961
         }
       ],
       "7714088537121049864": [
@@ -5826,6 +5764,10 @@
         {
           "date": "2026-12-14",
           "views": 1522
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1522
         }
       ],
       "7714469591803530504": [
@@ -5880,6 +5822,10 @@
         {
           "date": "2026-12-14",
           "views": 1608
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1611
         }
       ],
       "7714831941144546567": [
@@ -5930,6 +5876,10 @@
         {
           "date": "2026-12-14",
           "views": 1142
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1143
         }
       ],
       "7715254714526371079": [
@@ -5976,6 +5926,10 @@
         {
           "date": "2026-12-14",
           "views": 678
+        },
+        {
+          "date": "2026-12-15",
+          "views": 679
         }
       ],
       "7715551881233239303": [
@@ -6018,6 +5972,10 @@
         {
           "date": "2026-12-14",
           "views": 644
+        },
+        {
+          "date": "2026-12-15",
+          "views": 645
         }
       ],
       "7715824375865363719": [
@@ -6060,6 +6018,10 @@
         {
           "date": "2026-12-14",
           "views": 670
+        },
+        {
+          "date": "2026-12-15",
+          "views": 672
         }
       ],
       "7716241329763781906": [
@@ -6098,6 +6060,10 @@
         {
           "date": "2026-12-14",
           "views": 2596
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2597
         }
       ],
       "7716688778571631890": [
@@ -6128,6 +6094,10 @@
         {
           "date": "2026-12-14",
           "views": 552
+        },
+        {
+          "date": "2026-12-15",
+          "views": 554
         }
       ],
       "7716968480414633224": [
@@ -6158,6 +6128,10 @@
         {
           "date": "2026-12-14",
           "views": 791
+        },
+        {
+          "date": "2026-12-15",
+          "views": 834
         }
       ],
       "7717314975538089234": [
@@ -6180,6 +6154,10 @@
         {
           "date": "2026-12-14",
           "views": 2868
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2873
         }
       ],
       "7717800603430276370": [
@@ -6198,6 +6176,10 @@
         {
           "date": "2026-12-14",
           "views": 564
+        },
+        {
+          "date": "2026-12-15",
+          "views": 569
         }
       ],
       "7718190269698444552": [
@@ -6212,6 +6194,10 @@
         {
           "date": "2026-12-14",
           "views": 461
+        },
+        {
+          "date": "2026-12-15",
+          "views": 463
         }
       ],
       "7718577016332750087": [
@@ -6222,12 +6208,26 @@
         {
           "date": "2026-12-14",
           "views": 2821
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2836
         }
       ],
       "7718970262544305415": [
         {
           "date": "2026-12-14",
           "views": 4211
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5684
+        }
+      ],
+      "7719314756057697544": [
+        {
+          "date": "2026-12-15",
+          "views": 3675
         }
       ]
     },
@@ -6235,75 +6235,71 @@
       {
         "tag": "campeon",
         "count": 2,
-        "avg_views": 27588,
-        "avg_likes": 4473
-      },
-      {
-        "tag": "fy",
-        "count": 2,
-        "avg_views": 14361,
-        "avg_likes": 1291
-      },
-      {
-        "tag": "river",
-        "count": 3,
-        "avg_views": 9979,
-        "avg_likes": 879
+        "avg_views": 27706,
+        "avg_likes": 4491
       },
       {
         "tag": "brasil",
-        "count": 7,
-        "avg_views": 9144,
-        "avg_likes": 1337
+        "count": 8,
+        "avg_views": 8493,
+        "avg_likes": 1195
       },
       {
         "tag": "capcut",
         "count": 11,
-        "avg_views": 6574,
-        "avg_likes": 907
+        "avg_views": 6735,
+        "avg_likes": 913
+      },
+      {
+        "tag": "seleccion",
+        "count": 2,
+        "avg_views": 3510,
+        "avg_likes": 162
       },
       {
         "tag": "futbol",
         "count": 35,
-        "avg_views": 3966,
-        "avg_likes": 432
+        "avg_views": 3321,
+        "avg_likes": 365
+      },
+      {
+        "tag": "neymar",
+        "count": 3,
+        "avg_views": 3030,
+        "avg_likes": 123
       }
     ],
     "posting_patterns": {
       "best_weekday": {
         "label": "Lunes",
-        "count": 5,
-        "avg_views": 12444
+        "count": 6,
+        "avg_views": 11022
       },
       "best_daypart": {
         "label": "Tarde (12-18h)",
         "count": 9,
-        "avg_views": 8622
+        "avg_views": 8654
       },
       "sample_size": 40
     },
     "stats_source": "api",
-    "posting_streak": 2,
+    "posting_streak": 3,
     "weekly_summary": {
-      "week_ending": "2026-12-14",
+      "week_ending": "2026-12-15",
       "videos_posted": 7,
-      "followers_delta": 1,
-      "hearts_delta": 800,
+      "followers_delta": 0,
+      "hearts_delta": 900,
       "top_video": {
         "title": "Neymar y el cumple de su hermana  #futbol #curiosidades #neymar #carnaval #CapCut ",
-        "views": 4211,
+        "views": 5684,
         "url": "https://www.tiktok.com/@ariel_betta45/video/7718970262544305415?utm_campaign=tt4d_open_api&utm_source=sbawz2v3srd8ldwfhb"
       },
       "top_hashtag": {
         "tag": "futbol",
-        "views": 11477
+        "views": 16100
       }
     },
     "view_trend": [
-      {
-        "date": "2026-10-16",
-        "avg_views": 28909
-      },
       {
         "date": "2026-10-17",
         "avg_views": 29007
@@ -6539,6 +6535,10 @@
       {
         "date": "2026-12-14",
         "avg_views": 11775
+      },
+      {
+        "date": "2026-12-15",
+        "avg_views": 9515
       }
     ],
     "last_weekly_summary_sent": "2026-12-14"
@@ -6547,14 +6547,10 @@
     {
       "handle": "deportealanoticia",
       "label": "DeporteAlaNoticia",
-      "followers": 121100,
-      "hearts": 676700,
+      "followers": 121000,
+      "hearts": 676800,
       "ok": true,
       "history": [
-        {
-          "date": "2026-10-16",
-          "followers": 126300
-        },
         {
           "date": "2026-10-17",
           "followers": 126200
@@ -6790,6 +6786,10 @@
         {
           "date": "2026-12-14",
           "followers": 121100
+        },
+        {
+          "date": "2026-12-15",
+          "followers": 121000
         }
       ]
     },
@@ -6800,10 +6800,6 @@
       "hearts": 121300,
       "ok": true,
       "history": [
-        {
-          "date": "2026-10-16",
-          "followers": 3367
-        },
         {
           "date": "2026-10-17",
           "followers": 3366
@@ -7039,20 +7035,20 @@
         {
           "date": "2026-12-14",
           "followers": 3335
+        },
+        {
+          "date": "2026-12-15",
+          "followers": 3335
         }
       ]
     },
     {
       "handle": "factosfutboleros_",
       "label": "factosfutboleros_",
-      "followers": 7224,
-      "hearts": 379100,
+      "followers": 7234,
+      "hearts": 379600,
       "ok": true,
       "history": [
-        {
-          "date": "2026-10-16",
-          "followers": 6347
-        },
         {
           "date": "2026-10-17",
           "followers": 6357
@@ -7288,20 +7284,20 @@
         {
           "date": "2026-12-14",
           "followers": 7224
+        },
+        {
+          "date": "2026-12-15",
+          "followers": 7234
         }
       ]
     },
     {
       "handle": "charlie_carrillo_",
       "label": "Charlie Carrillo",
-      "followers": 964600,
-      "hearts": 576400000,
+      "followers": 964400,
+      "hearts": 576600000,
       "ok": true,
       "history": [
-        {
-          "date": "2026-10-16",
-          "followers": 962700
-        },
         {
           "date": "2026-10-17",
           "followers": 962800
@@ -7537,16 +7533,15 @@
         {
           "date": "2026-12-14",
           "followers": 964600
+        },
+        {
+          "date": "2026-12-15",
+          "followers": 964400
         }
       ]
     }
   ],
   "history": [
-    {
-      "date": "2026-10-16",
-      "followers": 972,
-      "hearts": 61600
-    },
     {
       "date": "2026-10-17",
       "followers": 972,
@@ -7841,15 +7836,55 @@
       "date": "2026-12-14",
       "followers": 1080,
       "hearts": 86700
+    },
+    {
+      "date": "2026-12-15",
+      "followers": 1080,
+      "hearts": 87000
     }
   ],
   "news": {
-    "updated_at": "2026-12-14T09:28:54.811Z",
+    "updated_at": "2026-12-15T09:58:56.541Z",
     "topics": [
       {
         "key": "futbol_ar",
         "label": "Fútbol argentino",
         "items": [
+          {
+            "title": "Tras su presentación en Tigre: los dos momentos más picantes de Nelson Vivas en el fútbol argentino",
+            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSXF6RUZ5aTVYOVBSamE4dGExc1BZTjl0ZnU4S2hpeW9OVlhWVDUwdktMWFA5SXFQaWZDZHVvem1pS2Jkc21YWGdUWDRUWkZ6YnF6Z0hZeGwteWoyb3N4cmt2TWtIUV94NXBoN1VHZ0NvbHJqMS1QT01MZnN4dGxXZmVkb3FCWGhHd1luS1JqVEhEdGUzaS13UjFBZnQ3SnM2VE42SjZDb2w2ek1VX0JWVjZLSDdPZXN0ZDhhUGd4cy1zbkJOdnptMkxHdVNlX3Y4T2FWQjY4ajc4Sm8zNG05RWc3SUh3SGNvRXk4Wkw2bUlBSjhw0gH6AUFVX3lxTFBVNXA3ZkVHMi1QbEFUUjlta3RfeE9zQjc2VlgyZE9hb3BPMUhmdDA0MjFIOWlRWFlEdE9WU0RRcXdIYVJlSDd1ZGtOYjBMWjZkR1Fha3hRT2hRdlF1VmQ3OTI5QlJ0N2lHYnVOdmtNNkZadFVTVFItWVJYWWpzeVkyYUtNeVRXRXRXaWZ4WG54QS1jeUxjLTVfOHZJaWhGUE1xUGJhZ2dwTEh1SXdEbXFvUHdmQ0tmaTlvZmptVXpRY3BfQjRxbkhMV2U1aV9qYkllS2RFczdvR3lRZl9aRlZ1bzhvNEJ5Ym5JRWFWRW1WajJ2T2JIZ1ozcVE?oc=5",
+            "source": "Olé",
+            "pubDate": "Mon, 14 Dec 2026 21:56:46 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "Cristian Tarragona finalizó el año de la Liga Profesional como máximo goleador",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTmpGZ0ptVmJNR0hvNFZRUjQ3VUMtRUZGaFl2SlhjV2hFOC1IZjNiaUxXOHl0aDdqNHJZTU5Qa3ZPMVNubXMxb3JicjhlTlMwYzJlLWJpNnZLemZkcFpxM0tlNk05eGJlWmdlYmNIVTluVnEyWGdySjRlS0ZsTnNreTRncThIcUxxZ29RV0gwYnVBZ0VUZkxWOW41c3RqbjlFdnQxWmVDWmZza1pxeEdUVURfTjBWZWF4V2dkeWlzUGJqWThubS13NmswTVNuSkdrUE45RFBCN01GNTFRMXFXbzEzd3B0VEk?oc=5",
+            "source": "El Litoral",
+            "pubDate": "Mon, 14 Dec 2026 19:08:59 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "Se postergó: la Copa Argentina será sorteada el mismo día que la Primera Nacional",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSS1LMTFBVk11RzVpcUQyLVJFMW0tV2p4bldHbVJJcmotTmxwamNGcUd3UW1JdVJ1ZUdTRFRUMmV0Ml81WDU1UVltcl9mWGVRMjd1T0kwdGJ6LWdqZXh3ZXV6VDY3ZmhlT053cnB5cXFKbU9VbHpfX01WUTZSQmNwSFVDam14ZTJtaWtRY1htZV95cU5jbDg4SFBZbDM4eTdPVUI0SGt0T2FMN1Bsbm9zUllNU2pkQUNMRUR0d1RwWkhvd9IBxwFBVV95cUxOd0JpU2RZVVJxZTlINmFJVWNNVGQ4X0ZaS1RJMlNjX1R2MGdIUlBad2o5R3J1ZnFZTHgtQlM4ZGVBUTNuSlBJN0lLUzlDbE5TMU5yeHYtd0tBUGxpQzRPSExPbkwzRTloSTZQaUpySTQxT2Q3bGVVeDRlbDJGbmRwM1VIY21VZC1sWExmOGZzUnNydnRaM2xmZTJQU2VSZ05mdGhNODlGY3QwQjJHaDdrYUxWTV94d0hwb0xVaWJfSTVWRVVHamNn?oc=5",
+            "source": "Lmneuquen.com",
+            "pubDate": "Mon, 14 Dec 2026 16:42:00 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "Trofeo de Campeones 2026: cuándo se juega, fecha y sede",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWxIUGFjLVppS1BMZEY3aGYtLXJZSVAzZ3MwUkNkOGVIZDlHbHFfNTJ2bDdGUnJUZzBhNWFFWlEyVjJWT3I3Zi1SUmEzVFdxcmd3ZnpueFVrWVExcHBwWThfZzJSOFFKeVhjQTVaeVkyQUhfWTd0SDZzZE1hdUxWeklYb1dPeGtGa1g4MWFrSWVqX2NNODJYa1lUSE5GYTRISmFGeW5lTnFLcnVVZzFJaENYQWcwQQ?oc=5",
+            "source": "El Gráfico",
+            "pubDate": "Mon, 14 Dec 2026 16:32:21 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "El sueño del pibe: de jugar en la liga local a firmar contrato con un equipo de Primera división del fútbol argentino",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcS0xWjAwYmxqa2dHTXd0SWlHLTh3UUlqbEoydTdhUVhEQ2VVclFIaXFxemhsSmRPN0s1R25na1RWM3dzeG81dENEb1AxMmY0VXJWa0s1S3VJWC1MQk55SUFqdlhueGFRX0p5bF8xNkpDVkVKUnV5NjRuSVpQblJxVkktU3h0SjlSd1VMSzY5YW9QN3FCVWZFZmRvSkFTT0xEcWtVR3pGeXJyTjJydGhNSEEwRlE5MVRPRGxQdE1IbVBkamNfdXhBMEhPa09LNzAyQnROTVlveGhWS3lNWE9xcWI1cGNIUQ?oc=5",
+            "source": "Aire de Santa Fe",
+            "pubDate": "Mon, 14 Dec 2026 12:40:00 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
           {
             "title": "Colón y Madryn igualaron en Santa Fe y definirán el ascenso en Chubut",
             "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRk9jeENyZnozSFBuRThYOHU1c245OWhqdC1OZnBuVml0X1hZRmNPTk9icGwwWXc1cmdJZ08zcVpKbkVVX2JENm02aTVMZEVJYWlfdzgtX1BwYkNqUHdTZTJNUHFoV3pSQXpKLXQ4enl6dTdER2tFTjZUaGZ2MjA5dXpUcWFFdHVTTUk5Y3ZzUnlRY01fM01VNWNUMC0?oc=5",
@@ -7928,53 +7963,11 @@
             "fetched_at": "2026-12-13T04:18:11.677Z"
           },
           {
-            "title": "La racha de River en finales ante Central y otros 99 datos de la previa del Clausura 2026",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd0NkcU1KRERiOGF3S0wzR1gzZDZJeTRpUHllQmNSZ3EzZkFXaUdObk1sc3czYV8wWVI2MzNOWFZzVWRJSWxUNTltdHhRcEx1TTUycjdLaTJkNDV4UG4xMDNNY05PbGlDR3MxYWl6RHJ1cl9HN0tJUXhRdmVOeU45ZFJOSzF6dlZ5NUJDM1djQVQzd1BqZ0ZWakFxNkc4YlY1aFczc0Zka0otaE5EaGJrTnFBbjhYNGtGVFp1enFoMTFmM2pQQ2ZJSnFwcnV6WklJM3hQcDViSHo3SU9JMmMzWlBZZmZ6dw?oc=5",
-            "source": "El Gráfico",
-            "pubDate": "Sat, 12 Dec 2026 03:57:18 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "AFA definió cómo será el torneo de Primera División en 2027 y mantiene el título por tabla anual",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1FEd1cxNU1WblUwcWtLbGdsMkF6QU8zemN3REYzS2hZV3dzVGNUbFdNaHJ3WGxPcmttZGtCdHFkNzFPcFc5WXFhRTZnT09YbldwNzJXLVlGaDQxUFo5Rll0WXpNTjdCUm41WWJSZUpZNU5JYjBxS0JyV1FMZ1JmLWFZdGMxUDlBVmt2ay1hcmU1QjhRd1JSam55b2tFeDJ1OHJ4blFENjV0Y3FNZms3Z1poSUpJUGl5QmdtUXlJekd3QngyeDZ4UXNsYWJpQ3AxMF8tY2xTOHVFT2didDlTcFBRQWlheThXSm9pN9IB7AFBVV95cUxOV1FEd1cxNU1WblUwcWtLbGdsMkF6QU8zemN3REYzS2hZV3dzVGNUbFdNaHJ3WGxPcmttZGtCdHFkNzFPcFc5WXFhRTZnT09YbldwNzJXLVlGaDQxUFo5Rll0WXpNTjdCUm41WWJSZUpZNU5JYjBxS0JyV1FMZ1JmLWFZdGMxUDlBVmt2ay1hcmU1QjhRd1JSam55b2tFeDJ1OHJ4blFENjV0Y3FNZms3Z1poSUpJUGl5QmdtUXlJekd3QngyeDZ4UXNsYWJpQ3AxMF8tY2xTOHVFT2didDlTcFBRQWlheThXSm9pNw?oc=5",
-            "source": "Alerta Digital",
-            "pubDate": "Sat, 12 Dec 2026 02:12:21 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "Marcelo Ortiz vuelve al fútbol argentino: el correntino es nuevo refuerzo de Deportivo Riestra",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVhLSV9LejM5Z3RIUEpiT1Fpc1d5SUhJYVp2MXR2d0QyajVwUTZNMEFYWnVoVl9zQWlwUmpSX2dxSFd6S01NS2ZsdndjUW1BNlh5UHNVNnVjLU00UVNRamx6OGdXcVJUSzlwQmRfWWtPNjhZRWVJdl9nUnA2YWtEQ2RmNDdnalpnS1Q1YVZfUEJxYzM1RWpWUHNDbW5qeE9sNjNVaVp4YzRpQ0hzS2xEcjc5cFdvdGQwZ0prR2F3cTlqN2J1SUU4eVFDc0kwY0cwSHR1Qg?oc=5",
-            "source": "La Red Corrientes",
-            "pubDate": "Sat, 12 Dec 2026 00:30:32 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "La Liga Profesional confirmó el calendario del fútbol argentino para 2027",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFJIdTVibHJOU29KTkU1ekVUT250QTk4d0dVNzQyUFMwOEZaQTFOakxrSDU5cDY3QS12cURiaG1WQ3pUR29GQkFXclRtU0JGRTJpYWJaYmlydmV6WjdRbVVnT2JLUFpHTVRrREVLR1hrbE5WWWZ3UFdGWlNlaHVoOUU0UnE3cjFjSVF1VHJqc3VSV3E1ekNfNHZBY3hjTHpVem51OFozYldGVEprZ2FhMNIBsAFBVV95cUxOdFJIdTVibHJOU29KTkU1ekVUT250QTk4d0dVNzQyUFMwOEZaQTFOakxrSDU5cDY3QS12cURiaG1WQ3pUR29GQkFXclRtU0JGRTJpYWJaYmlydmV6WjdRbVVnT2JLUFpHTVRrREVLR1hrbE5WWWZ3UFdGWlNlaHVoOUU0UnE3cjFjSVF1VHJqc3VSV3E1ekNfNHZBY3hjTHpVem51OFozYldGVEprZ2FhMA?oc=5",
-            "source": "11 Noticias",
-            "pubDate": "Sat, 12 Dec 2026 00:29:55 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "El ex DT de Gimnasia que sorpresivamente dejó su cargó en un equipo de Primera División",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTFQTmtJUm9lbUtnanJ0Zm95STJrY2FTMk9sX1A3Q05TNUg4VUhqMi1aQkU2Zzd0RDVpemhROTZXYm1NVGlOVDdUTjg5V1ZzejRXV215Zi05aDZuZjRzSHpuaVc0OUZpTmdvLU1URDczNlMyV0VqUGRiaTM3dktuWk96Szh5Uk9NWDVyMzIwbzNlbnFBZmF0T21nUGtRblV6RWJOdHBxRzdydGFHYXFtdHpDRDdDTk54NGZUbmZYWQ?oc=5",
-            "source": "Infocielo",
-            "pubDate": "Fri, 11 Dec 2026 21:54:43 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
             "title": "Fixture del Clausura 2026: calendario de partidos y resultados",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdk1qSENCX1VFS0Y2MEh6ZGtCUFA1STNnbjJsVUhWT2lsX1U3alBidjNkZVpJdzdMS2dFQjllWEdLVUFKMUZUVGE4RER3Y25FdkJBQ0plLV9sQy1TWU5tMkhhejE3MFJmMHEwYjFlYm9HdlJJdnFlRS13bldWdjk2ajgtdkdFU0RwMmdOSDZyYjA1TVN2bm1HTERURWgyNlhHLUJWWHhwWWY2ODBCSGMtUzRnZTJvVjJLbjBIc282VE9xck1VZW1Z?oc=5",
             "source": "TyC Sports",
             "pubDate": "Fri, 11 Dec 2026 14:04:01 GMT",
             "fetched_at": "2026-12-12T11:01:11.520Z"
-          },
-          {
-            "title": "Sin partidos entre semana ni durante las fechas FIFA: se confirmó cómo será el calendario del fútbol argentino en 2027",
-            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORGM4ZU5DWl83bHlXY0h5OHJaWEFRY1hJZWVMbnp6M1JrLVd5S0tjSlE0eEhLVlEtM1V4bUZTb2tGTS1LbDEtWGdDY3dpQXhsVmhkSVhJNEpWSGxGM2preERxa0hxZTJ6UUNzT2duTlNxSW9oWlhKMnZ2UmpHUlk1a0d1S0lJVzk0TGF0Uk1Lc2VVLWRCU010X1VvSnNhRU9SZTdXdmZQeXpKUEhDSE9YcFpHdTVsSzR4LV9MbVRVZ1hSUVZzVk0yZmFrWDlnWlIyYjVuUEpDaHZOblU5cVlKaUxKd2ppQlh5cS1zVU1LNTEyQ0nSAYcCQVVfeXFMT1FiYXNxZV9rZzZ2dVNiRnhhVmgzTFBncUVUaFVnQ2dKSmlxcXE0ZWpLbThFVTJ6b01FQzgwNWJsSHFVc1lVSERiQTZjcGxzU1FBVi1jZVhpNTBpR2VDaXhFOGx6RTVZZS0wMWJ5czZXaEdvOG1MMFF1WXctQnYwUUtpbGRUSm90Z1J2bWZpVXI1cmR5N0xWb1VpOF9TTG5KdktwVU5kcWtLYmxYaVlLTG1rb3BzVHJ1em5SUy1YdndGZGxxZEJfRmdLRzNpVUY1bHJUQV9lMFNCVjRXSG9MWjREbWp5eWNzWGp6eVBKTm9DWEcxaktSOVVwWms1Y0Y5NXlhZVVDSG8?oc=5",
-            "source": "TN",
-            "pubDate": "Thu, 10 Dec 2026 20:46:13 GMT",
-            "fetched_at": "2026-12-11T10:53:27.635Z"
           },
           {
             "title": "Mercado de Pases Argentina 2026: altas y bajas de la Liga Profesional",
@@ -8012,6 +8005,27 @@
         "key": "basquet",
         "label": "Básquet",
         "items": [
+          {
+            "title": "Apuestas NBA en Argentina: guía de cuotas y mercados",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQjBkRFpsR3lHSUlzbzlnVWs5a1JiY1FTVHp1emxUaVEyUjY1cTdRaTIyQ2hwVThjbXQ3Y3lGSzVnak13OHBnYm8xcVRWWk9hZ2dSYXZyUUpILUhSVE83VGxWa2pNYzBZQWE1UDF3VFcxNjZPd3ladWVFVS1jdW9yUXZWUWk?oc=5",
+            "source": "365Scores",
+            "pubDate": "Tue, 15 Dec 2026 05:33:35 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "Cómo ver la NBA en Argentina: Días, horarios, canales y opciones online de la temporada 2026-2027",
+            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNU0VZbktLb1Q4bGx0TVl4aDRJbmExNnNBbC0yMmJ4dERVNmo3eHBxTzc4MWtQRmx2a29vUlU5YjJQTlMxRWVUU1dVZE40M2hyM1E5bU1zNTJEVGtKdzc5R1o1Z2ZRZVd2MWlHMld0Q0FzdXUzVUh4ZG9CSkNLTHNfZUF4V1pmUEdRRGdxZzhIMEFZODJYZ0dWeGFoZkNpOFh6aU8xMWJlektEUmkyMFFQXzFFSkh0RXoxSmhmUjVQUUhmd3ljRXZ2Q1ZZWWFoa21VaEI3blRIeGNsWU5Hb01HWUN2Z1hCRlN4N09Qak1rMnU3SGwtOXgxYWFkb2xlNXk1X2d4ekdwb2tkTEFJeHNN?oc=5",
+            "source": "Sporting News",
+            "pubDate": "Mon, 14 Dec 2026 21:20:26 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "YPF vuelve a ser main sponsor de la Selección",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYlB0N0VJU3V4LUoxUU1IVzFPLWwtOVc2cFFZencxaVNLNGJtdl9OY3l6SmhxNWF5UDJ1aDl5SHlXYVpzMk5RYjFab2xiMFlqSXkyeS16RW83NGpPX0Y4RmxobXRFd3JLVXVDTjNSY183dm1iakY0bjJuUGZ1eXg4aVk2NkZkaFo5R0ZkX3l5VzlJNUE?oc=5",
+            "source": "Uno Contra Uno",
+            "pubDate": "Mon, 14 Dec 2026 19:05:54 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
           {
             "title": "Tiene 25 años, firmó un contrato por US$ 269 millones y construye su imperio más allá de la NBA",
             "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVd3S00wQjgzZmRYT1VhaEV3djJ0V21ZREhrLTB3b0FWN1dZNFBBUVZXc3YyRjllMDFGSTdXdmI4VU5Sek1jXzh0WnRzTWtETldyY21jb2Rkcno5NlJVV0ZZYVgxNGxwQzFWUHZrVEx6ZTlfVUJ6Wm5icGF5eFpESEtNMXllN1gzNHVkYVFlYzJpNm8wcWx0dF9pOGxZSU8yNkttMWxuNFhMM0Y3SUlPd1d3dnFkS0lROVNjRElzR2cxdFVVaXlfdjR1b9IBywFBVV95cUxPQVd3S00wQjgzZmRYT1VhaEV3djJ0V21ZREhrLTB3b0FWN1dZNFBBUVZXc3YyRjllMDFGSTdXdmI4VU5Sek1jXzh0WnRzTWtETldyY21jb2Rkcno5NlJVV0ZZYVgxNGxwQzFWUHZrVEx6ZTlfVUJ6Wm5icGF5eFpESEtNMXllN1gzNHVkYVFlYzJpNm8wcWx0dF9pOGxZSU8yNkttMWxuNFhMM0Y3SUlPd1d3dnFkS0lROVNjRElzR2cxdFVVaXlfdjR1bw?oc=5",
@@ -8062,27 +8076,6 @@
             "fetched_at": "2026-12-12T11:01:11.520Z"
           },
           {
-            "title": "“¡Gracias, Lucho!”: el catamarqueño que deslumbra con sus triples llegó a los 100 partidos en Deportivo Viedma de Río Negro",
-            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeUFYWkgwaUFDRnRRd05YREIzTlhKLUQyNTJTYjZHemNLemxPeUtzNWRlc2FyT1F5WlBaNS1CejlVUUgtQ3MzVS0teUVidzVCTm9MZGR2S1UyZUgxSDJTaEx1WVN5d1JvQ2lfaHpaeU5VU3FiQzZRVFBDS24yVEttbXdYa0F0YnFkXzJHYXN1Unc1R2Rka2o4ZElOV1ZhTW9UYmlrRWdBaDY0S3ptWnJYZmN1cE1uc0hTTm9GVXQ2cXRoSWxKVWlpdDZqV25qMWRYcEZYWXNFWEFyVTR6UmhEMWN4cDNNRmlzNHlTSTB6ZlpISm9B?oc=5",
-            "source": "Diario Inforama - Catamarca",
-            "pubDate": "Sat, 12 Dec 2026 00:48:35 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "ACBxUCU: Laprovittola, más allá del básquet",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0NibERrOWl6cXotNGZvYWFqZ0s3X2hzS2todkVzQks0Ym92dWJta3RKQ196WWVTbnZ1U3J2anctUHdNY3cxVTlZVl9HZXczSHFtVHRTTW0zRGkxaUdVUzFPQVhMNkFzRkt0VVNtTXk5SzhsdkZNNHdGZlZwQWxIeGtVLUJ6T2FCWWJ6TGNyR2Y?oc=5",
-            "source": "Uno Contra Uno",
-            "pubDate": "Fri, 11 Dec 2026 22:48:34 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "Las Matadoras van por un título histórico, las Leonas en Córdoba y la final del Clausura | 11 de diciembre",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlZXV29vWllWN0lWdzN0anY1VTBWRGtrV0pnb2pOdkdfVGgxbUYwX3VGdjlJZ21YYVZJNVJSUWlxbWRpcTViZFBFanJOc2U2d3ZJelBzQmQ4WUdNYUFULWx3LUtCN19pLXJ1WWZLWmhDTDlSbWwxakhVVlNNcFV1RDdNM19yMmxjek9KdTIzMzRUZTl2bWh5d1VhM3BHRlBacl9zVE1kUWFNOGFtRWlPbGhVQkkwTnR2RllJ0gHAAUFVX3lxTE51Y0YzQ3EzVzV4YkJIeFNhTVNjdlpqZWtfNVota09SOHlSYnNZdWJZRlZUWC1sWUJfS3FFVldIY3l5RG5NVk9GSUtHdW50dnJsZGFYTWtCcFp0dHVIUUpnNmlyU29tM3NfbXp0clRpWGs1c3ZUX1hRNkRuck44RWNmOHJVMW9pYUhKWmpXX1hNSnJrYm1qNzhwYld1SVItcWpxdm9XLXhheUJzdGl0aGxwalB2aDQ0SHhjbjZZZjc2cg?oc=5",
-            "source": "Hoy Día Córdoba",
-            "pubDate": "Fri, 11 Dec 2026 17:39:17 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
             "title": "Se define la NBA Cup: el cuadro final, días y horarios para los picantes cruces y el rival de LeBron",
             "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYm1sQS16dENxenNWU1NHVVoweU5acEJ0NWF0ZTlBRF9WMndxOF8ybk1JaEswYUZIVWVTM2VMcU8tQ2V3dm5jUG03c0Z4LUhfUGZ0YVYzUFgycEpJWGRWZlREUjlGLWphbTNWMlljR2xMcm8zSnd4cGsweW9yU1ZqZDRWQWo1SEpHX0hMS0RDeTRFeUtIUndRbWI0ekI1eFR0YWpNRGRFSDM3OXlmZTdFYWFMS1VpOTNPY09jSFd1dHdaS2FQeW9OTTg4VFpiX1XSAdQBQVVfeXFMT2tMNk9vYnlnLXRkRmlBeVowN0RjSlE1TDQzQTRKeFlQeHY2SDdEVDRuQno2LUZpelFvYndFWWMyeTJiUVdjNmNQNDM3SUxUSTJVbG43N1pDZW5lYXpLTFM5NThRT1Q3MU43NG4ySnRnWlZhMU9EMkNOZ0N0dTZNdEItQXdsVW0xMkdyMDRwRVA1Ry1kaGUtdXVueDVBZl80TEJDaExxTmtmUUdsSzRmU2FoZmJuZlk1SUZwckNRZG1Qa25jcWxoYzNJVjNUSUUzTmFlNzI?oc=5",
             "source": "Olé",
@@ -8095,13 +8088,6 @@
             "source": "Uno Contra Uno",
             "pubDate": "Thu, 10 Dec 2026 17:30:34 GMT",
             "fetched_at": "2026-12-13T09:05:29.720Z"
-          },
-          {
-            "title": "Cerca de la expansión: la NBA recomienda la oferta de Las Vegas",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWdibzdQR2xrZlFxTElEdWhOMmxGbXR5bnF0QzNGMDBCdGQzYmhCUjFYNGdFVmtJYnZ1LWIyWXhydGwwYjdrdmtzeVRDYUh5aExJdGQyVUQ1NzVkVW54YnJ2d2ZSSnNNdmhxdGZuUl9lUnQtUWZLU3JTZlJlYTQtVlp1ekJlZUtXTnhTRUxzaUpQa3kwdDJET212Z1VnVDR3Vm1tbDJIZUJ6dw?oc=5",
-            "source": "Uno Contra Uno",
-            "pubDate": "Thu, 10 Dec 2026 14:09:10 GMT",
-            "fetched_at": "2026-12-11T10:53:27.635Z"
           },
           {
             "title": "Mariano Junco, un entrenador que hizo historia en el básquet rosarino: ganó nueve títulos en nueve años",
@@ -8195,6 +8181,41 @@
         "label": "Fútbol internacional",
         "items": [
           {
+            "title": "Campeón y favoritos de la Premier League: mejores momios, pronósticos y cómo apostar en la liga de Inglaterra",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWY0MGNCZ1FaeTdlQnp5TW8wazQ0REtJMEZ4WE83UmVGYi0xb1NkVFFPYXRrLUZLdG1WVzllVjR4S0lPMHhvZElXbEpvUjBYUkZEdXFRdUk1aE1PejczcDJGQkNnei1CTmp5UDJrNFFQNlY5VGdkcXVjZ1B0S0xWZXlIMWdVbnh1YnVVR2Vfd2VDRUxKYVBCUU9kbXVpVGFBcFRsWGpKMzNZdktXdDc1UWU5OVpwNURjdTE0Tg?oc=5",
+            "source": "Sporting News",
+            "pubDate": "Tue, 15 Dec 2026 01:03:01 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "Alianza Lima confirmó si fichará a estos cinco jugadores del nivel Selección Peruana en 2027",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmxDb2hwQm1ncmhoMWg0M2dpdTNqcVhfNEI2Ykc2QzhZZEdtT1RQcExvWkotTDk5Y203cGJ0V3g4Q01rQ1RpNTQ4cnJzbkFtc0RVOXM1dG5XQWgxQ3M0WmVCb0ZHTW4xM0FiUmJuWjJ5Q3gzVFR0alJPNWk5VHRyVEZpMzM5OWx4X2VTeGEyc2ZSaWlORHhZbzh2VEJNNW14VkJZUWQ0Ym14ZnVRSnppNWRZVTZWamw1R2tKYjQxM29UbF9PRTZn0gHMAUFVX3lxTE1rcm0yMVBfOFpOZURVQVE5X0FGeDVSamwzRFVTN1FEak5wdFdkYkp2TndsMnB2S2Yyb1VIV2hBeDdoUVVGWGx0U1FiQUhTT2tLalpLWTlHdHp3M01icmhSNUhHeGtvYU1VdERQcWE0ZWRoM2otUEtxQ0d1N1dsb3Y3YzB2aEcydXVBblNvdGlWN0trUmYzLVdZYTc1cE9fVE9ycW4wMGRKenJLZi13Mk9Vd2FZQ2gzdEVmNHVVUmxLVVlUaXZRalp1T2wxcQ?oc=5",
+            "source": "Bolavip Perú",
+            "pubDate": "Mon, 14 Dec 2026 22:51:02 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "Un All Black rompe el mercado y será el segundo rugbier mejor pago del mundo",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjV1UkRUSGN1MHR4dXpHMzRZd2NGNnJ3MldWMXJFcHZ2UWhDZk8xakNLSEZOX1pwUll3SDNFMWx6TzNqX3djTC14ekFEb3lqcmpiV3NvTGIxb3czaE9aWUcydlRhUUpJVDJGYkw3Yi0ya0FzMk1QRjBvdWs4dzhnZnJwcld5eHVUX0wxcnJCTFhnMkc1LUMzUUwxVmx0aDZuWkJXQWJYVzRvZXFrZWY4N2lB0gGyAUFVX3lxTE92NXVSRFRIY3UwdHh1ekczNFl3Y0Y2cncyV1YxckVwdnZRaENmTzFqQ0tIRk5fWnBSWXdIM0UxbHpPM2pfd2NMLXh6QURveWpyamJXc29MYjFvdzNoT1pZRzJ2VGFRSklUMkZiTDdiLTJrQXMyTVBGMG91azh3OGdmcnByV3l4dVRfTDFyckJMWGcyRzUtQzNRTDFWbHRoNm5aQldBYlhXNG9lcWtlZjg3aUE?oc=5",
+            "source": "Olé",
+            "pubDate": "Mon, 14 Dec 2026 22:19:24 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "La decisión de Lucas Robertone para volver a jugar en Vélez tras su lesión",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWU8wRXE0ZVlvaVJ1WHFHU1RBWmtCZnhWTkhidWRYTlJTWmw4ZFJNRkZ4NEU0ZS1sTGMzZmY5MGhvdnN6cHpZQTdSRjNic0Q4MWlLaGEyc2Q2OF95YjZOTDBpZGwzRndQMktKcFhIaEZQakFDZ3BaZE9zSWwzeS1iaDNXZlVIUzd5TU5GSmJFNlhQY0ZZU2NFeXdYU0dKVDNsejkyNW1saldKU3VJM09kdGtBaFNXZ03SAbcBQVVfeXFMUFlPMEVxNGVZb2lSdVhxR1NUQVprQmZ4Vk5IYnVkWE5SU1psOGRSTUZGeDRFNGUtbExjM2ZmOTBob3ZzenB6WUE3UkYzYnNEODFpS2hhMnNkNjhfeWI2TkwwaWRsM0Z3UDJLSnBYSGhGUGpBQ2dwWmRPc0lsM3ktYmgzV2ZVSFM3eU1ORkpiRTZYUGNGWVNjRXl3WFNHSlQzbHo5MjVtbGpXSlN1STNPZHRrQWhTV2dN?oc=5",
+            "source": "Olé",
+            "pubDate": "Mon, 14 Dec 2026 19:06:02 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
+            "title": "Atlético Tucumán oficializó a Troglio: sus primeras palabras como DT del Decano",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOW5Tby1Hd1NqMGUwcFY3OEJDQktUekZ0aFdzaFA5VDFnZ3d3OEhBMG1JTTAybHFLU2FvRkYxVXFOV09QY2tvMGtzZko2UVFFT0pBR3RFaDh2cFBNOEFSc3ZTekRTV0pETHZLbUdlMXM0WjRCa2Q2Qi0tMmp0bzlVSjdvWnd5R25tbEJpa2xTbUhMNlZ5cml1LUl0bFlvMmltWlR0SW5jQkJfSThlZko5djllMHBtaTFFWFVvdmVabUgxWUZYRzZ2LUp1TdIBywFBVV95cUxOOW5Tby1Hd1NqMGUwcFY3OEJDQktUekZ0aFdzaFA5VDFnZ3d3OEhBMG1JTTAybHFLU2FvRkYxVXFOV09QY2tvMGtzZko2UVFFT0pBR3RFaDh2cFBNOEFSc3ZTekRTV0pETHZLbUdlMXM0WjRCa2Q2Qi0tMmp0bzlVSjdvWnd5R25tbEJpa2xTbUhMNlZ5cml1LUl0bFlvMmltWlR0SW5jQkJfSThlZko5djllMHBtaTFFWFVvdmVabUgxWUZYRzZ2LUp1TQ?oc=5",
+            "source": "Olé",
+            "pubDate": "Mon, 14 Dec 2026 12:33:02 GMT",
+            "fetched_at": "2026-12-15T09:58:56.541Z"
+          },
+          {
             "title": "El guiño de Ezequiel Cerutti a San Lorenzo mientras define su futuro",
             "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY3VSZEVWS0ZRUFNQTjJfd3Q3eTBqNTlFV3BkMk5WalhBMDNjbHlnUVN6TkN6alptMlZ3UUZzVl9FcHc2ZUtfZ1hpU091elV2b1I0V2FmLUt6RnRrTVhORVhyS2hFLXFVUnozTnhheFN1ZDZGU2RmbEdCU1FDSE9IU3JTWWppZms3TXFUWWpPbVE2SlhxZEQtQm9lWFJOVnkxWHRXVC01U1N4MTRjZmpySzI1T3AzNXBEQnp5VTF2bjlrc21iU05UTXczRnlkc2ZuU2NGMVM4VdIB1wFBVV95cUxPY3VSZEVWS0ZRUFNQTjJfd3Q3eTBqNTlFV3BkMk5WalhBMDNjbHlnUVN6TkN6alptMlZ3UUZzVl9FcHc2ZUtfZ1hpU091elV2b1I0V2FmLUt6RnRrTVhORVhyS2hFLXFVUnozTnhheFN1ZDZGU2RmbEdCU1FDSE9IU3JTWWppZms3TXFUWWpPbVE2SlhxZEQtQm9lWFJOVnkxWHRXVC01U1N4MTRjZmpySzI1T3AzNXBEQnp5VTF2bjlrc21iU05UTXczRnlkc2ZuU2NGMVM4VQ?oc=5",
             "source": "Olé",
@@ -8242,27 +8263,6 @@
             "source": "Bolavip Chile",
             "pubDate": "Sat, 12 Dec 2026 09:41:45 GMT",
             "fetched_at": "2026-12-12T11:01:11.520Z"
-          },
-          {
-            "title": "Las Gladiadoras, dueñas de la historia: Boca empató en Córdoba, se consagró campeón en fútbol femenino y amplió su supremacía",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLWhrUzlFMlU4a0NMSUplZ3lvX1htRGVVUm9fN0lnVm1MeHdzU1RQMk9FbThPN1NneXprcVV4M2Q1VmNzYUhPcU5nVVkwZ0RUVlo0eU42VkVwZ0thaVpEaXNrRW5hbmdPUHV1SWMwZEV5SlhtdTBSdmNBY21QVEs2N0VIUUhlTFR1alU3a2pVVHJ2VlBEZk1zVTdXQks2eWdhSlhSZkROQTE4X1gtTjVPbm4yMUo5bHoyNFU2Z2ZpNHFOcnF4c05Ed2tqNFJQeEhrVDVZVNIB1AFBVV95cUxPLWhrUzlFMlU4a0NMSUplZ3lvX1htRGVVUm9fN0lnVm1MeHdzU1RQMk9FbThPN1NneXprcVV4M2Q1VmNzYUhPcU5nVVkwZ0RUVlo0eU42VkVwZ0thaVpEaXNrRW5hbmdPUHV1SWMwZEV5SlhtdTBSdmNBY21QVEs2N0VIUUhlTFR1alU3a2pVVHJ2VlBEZk1zVTdXQks2eWdhSlhSZkROQTE4X1gtTjVPbm4yMUo5bHoyNFU2Z2ZpNHFOcnF4c05Ed2tqNFJQeEhrVDVZVA?oc=5",
-            "source": "Olé",
-            "pubDate": "Sat, 12 Dec 2026 00:31:56 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "Mercado de pases 2027: los primeros movimientos de la Liga Profesional",
-            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQjlESzdVNnhYb1E4elBVMFE4MEI0T1NBMkJIaUR6V0NNSmFWRWFoSm12QlhnRW1udkYwX045Zy1vREFPYkNLcy1MN3dES1lWQW0wcUVKbFBjd1RWSnp1SmpKd25Xb19HT1RBRG1oNTRzekc1WU9uc0FFVWRncnhUUnhkYW9tMEpEbUtSaEg4eFI3WU1MT0w3TGc0eTAzaGxFb0tDUVJ6XzJpX1RxT0RZQnNBU29tQ2xIYWxuS0RrWk1vSUpRS1pFYlI1akJkaldhNEcyeVEzRFJpNlhBZFB1YzZSUmhuak9yN2dReXVB0gHzAUFVX3lxTFBtTzV6ZXBHVE44aXNWM1BoSDdsV2VtdFZvdHdnSTdBb0NaazZNOU1LNHVYOXZBSkU1SG9nWHl6eFBmRzNKWmVyaXB5RUt0eE5ZVjdiMmxOVUl0VVFBWXRtdF9sVmZKODFvOFR2ZE5YMWNJZlljUjFQZG9ZbVZrT0p5STk2dkxKMC10eWJ3dERnZkVUVzFud2hpZHlvVXZKZlFYM0g4YUdmcjd0U1dYRkdackVGU3E0WU44NzdBSVc1MlFDZVFkWndTU0FSQWhHZ0hqTXZvYnFJTmt2QzdBNFFvNzdnRmttWEZLazdPNEh0d01kYw?oc=5",
-            "source": "Olé",
-            "pubDate": "Fri, 11 Dec 2026 23:15:48 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
-          },
-          {
-            "title": "Valentín Barco podría dejar el Chelsea en este mercado de pases: el equipo italiano que lo tiene en el radar",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORWNjRllhcHdwR2lnYUxyLVRiVWlBYUNpdlE0RTVkemNXb3Z6QnRLTWE5VS1XTHRObWhsVkhDY3pIdFFDTlNDTjVqdGVuZnhkeThvY3RJcjBxZTVJR0YtTjFxLTVheEZEVTNKVG1QQjc4NENMR0dhN1BsVUZjazhVWHViM3pvaktEdVZFTk5EOTJ4TmpCc2U5QzU3TnIyNXVOLU1SZmhFaE11MDlrOTIwSXhCR25pRTEwTlM2UHNnWm5LX1BMVEFoalBBS0FHVWRBeXhLelVUWGZWZFpZU2xldUR4aXdFYkdm0gH8AUFVX3lxTE5WZDhpTURONmFDbXFPZDRCUmFYdldwYXoxek5JWUJjUUxEUnIxbUNSRjRFM1dOYllKN285VUd6Z09HLXZJTnlNTXFyY1o1TVJUTHZhd2xiRERfOEQzWWxZa2I3OTNZOEtuWDB4bm11UDI4MHdoMnV0NzFQMFRvdzR1dEtLUHM5M3dGamlXdVQwX2I0TUktOWRRdW5rNzYwV0JBNzNObEVDWWdRNVExS21vVFRWZzZZRDR3N1U0WHFkeXFYRk9HTzByeVhKdVp1MGZuYnFua1lHU1pjUGFHYzZ3NE5Jd0xYbzEtWmhGVExITXRWWWtwVkxpUVRkNw?oc=5",
-            "source": "TN",
-            "pubDate": "Fri, 11 Dec 2026 13:08:51 GMT",
-            "fetched_at": "2026-12-12T05:45:31.696Z"
           },
           {
             "title": "Los puestos que buscará reforzar Boca en el próximo mercado de pases",
